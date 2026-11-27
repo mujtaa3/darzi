@@ -88,6 +88,22 @@ refinement asks for more capabilities, and a read/write switch.
 [QUICKSTART.md](QUICKSTART.md) shows how to install `@darzi/core`, render a
 widget, get widget HTML from your model, and repair a widget that breaks.
 
+## Try it
+
+[sure-darzi](https://github.com/mujtaa3/sure-darzi) is a fork of the finance app
+[Sure](https://github.com/we-promise/sure) that embeds `@darzi/core` 0.1.0. A
+user describes a widget, and a model writes it. The user then approves each
+capability, and the widget becomes a section of the dashboard.
+
+The fork also shows how to limit a widget in 0.1.0. Each widget gets its own
+runtime, with only the capabilities that the user approved. The fork's server
+checks each call again.
+
+To run it with invented demo data, follow
+[MARZI.md](https://github.com/mujtaa3/sure-darzi/blob/darzi/MARZI.md) in the
+fork. You need your own model API key. The fork is unofficial: the Sure project
+does not endorse it.
+
 ## Your page's CSP
 
 darzi's frames are [`srcdoc`](https://html.spec.whatwg.org/multipage/iframe-embed-object.html#attr-iframe-srcdoc)
