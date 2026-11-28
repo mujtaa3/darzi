@@ -90,7 +90,7 @@ runtime.render(html, document.getElementById("slot"), { libs });
 ```
 
 `<title>` is a name to show to the user. It is model output, so show it as text.
-`<capabilities>` lists the names that the widget says it calls. In 0.1.0, nothing
+`<capabilities>` lists the names that the widget says it calls. In 0.1, nothing
 enforces that list.
 
 Fill `{{CAPABILITIES}}` with each capability's name, parameters and result. The
