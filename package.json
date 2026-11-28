@@ -1,6 +1,6 @@
 {
   "name": "@darzi/core",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Run LLM-generated widgets in a sandbox inside your web app.",
   "keywords": [
     "llm",
@@ -42,7 +42,8 @@
     "dist",
     "src",
     "prompts",
-    "QUICKSTART.md"
+    "QUICKSTART.md",
+    "CHANGELOG.md"
   ],
   "scripts": {
     "build": "node scripts/stub.mjs && tsc",

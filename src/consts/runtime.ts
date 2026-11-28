@@ -5,7 +5,7 @@
  */
 
 /** Library version, exported so a host can record which darzi produced a log line or a saved widget. */
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 
 /**
  * The default forbidden text: character sequences that make `render` refuse a widget

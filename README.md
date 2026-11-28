@@ -10,7 +10,7 @@ The video shows darzi in a fork of the finance app Sure, with invented data. Eac
 model call in it is real. The video cuts each wait for the model, which was about
 one minute. See [Try it](#try-it).
 
-> **Status:** version 0.1.0 contains the runtime. The containment is built and
+> **Status:** version 0.1 contains the runtime. The containment is built and
 > tested in three browsers. Per-widget grants are planned for the next release.
 > The API may change before 1.0.
 
@@ -74,7 +74,7 @@ so the attack suite tests it in each release.
 
 ## Who decides what a widget may call
 
-In 0.1.0, **registering a capability is the authorization.** Every widget can
+In 0.1, **registering a capability is the authorization.** Every widget can
 call every capability that you give to `createRuntime`, even one that its
 `<capabilities>` block does not list. Only the validation in your handler limits
 a call, and a capability's `description` does not. So treat each capability as a
@@ -103,7 +103,7 @@ capability, and the widget becomes a section of the dashboard.
 
 The video at the top of this page shows this fork.
 
-The fork also shows how to limit a widget in 0.1.0. Each widget gets its own
+The fork also shows how to limit a widget in 0.1. Each widget gets its own
 runtime, with only the capabilities that the user approved. The fork's server
 checks each call again.
 
@@ -159,7 +159,7 @@ use `base-uri 'self' about:` or `base-uri about:`.
 
 ## When not to use darzi
 
-Do not use darzi 0.1.0 if one of these is true:
+Do not use darzi 0.1 if one of these is true:
 
 - **A widget's data must not leave the browser.** A widget may send data out
   through WebRTC. You can close this path only in Chrome and Edge 152 or later (see
@@ -168,7 +168,7 @@ Do not use darzi 0.1.0 if one of these is true:
   inline scripts, so it loses a main defense against XSS (see
   [Your page's CSP](#your-pages-csp)).
 - **Widgets need different authority, and each cannot have its own runtime.** darzi
-  does not enforce per-widget grants in 0.1.0 (see
+  does not enforce per-widget grants in 0.1 (see
   [Who decides what a widget may call](#who-decides-what-a-widget-may-call)).
 - **You only need simple views.** If a chart or a filter is enough, let the model
   return a small spec, and draw it with your own components. No model code then
