@@ -4,6 +4,12 @@
 each widget. The widgets use your app's real API, and darzi never trusts their
 code.**
 
+https://github.com/user-attachments/assets/039bf2d7-4fcf-47e4-94a3-149a14404dd6
+
+The video shows darzi in a fork of the finance app Sure, with invented data. Each
+model call in it is real. The video cuts each wait for the model, which was about
+one minute. See [Try it](#try-it).
+
 > **Status:** version 0.1.0 contains the runtime. The containment is built and
 > tested in three browsers. Per-widget grants are planned for the next release.
 > The API may change before 1.0.
@@ -87,6 +93,24 @@ refinement asks for more capabilities, and a read/write switch.
 
 [QUICKSTART.md](QUICKSTART.md) shows how to install `@darzi/core`, render a
 widget, get widget HTML from your model, and repair a widget that breaks.
+
+## Try it
+
+[sure-darzi](https://github.com/mujtaa3/sure-darzi) is a fork of the finance app
+[Sure](https://github.com/we-promise/sure) that embeds `@darzi/core` 0.1.0. A
+user describes a widget, and a model writes it. The user then approves each
+capability, and the widget becomes a section of the dashboard.
+
+The video at the top of this page shows this fork.
+
+The fork also shows how to limit a widget in 0.1.0. Each widget gets its own
+runtime, with only the capabilities that the user approved. The fork's server
+checks each call again.
+
+To run it with invented demo data, follow
+[MARZI.md](https://github.com/mujtaa3/sure-darzi/blob/darzi/MARZI.md) in the
+fork. You need your own model API key. The fork is unofficial: the Sure project
+does not endorse it.
 
 ## Your page's CSP
 
