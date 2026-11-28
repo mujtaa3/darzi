@@ -95,6 +95,11 @@ widget, get widget HTML from your model, and repair a widget that breaks.
 user describes a widget, and a model writes it. The user then approves each
 capability, and the widget becomes a section of the dashboard.
 
+This 60-second video shows the fork with invented data. Each model call in it is
+real. The video cuts each wait for the model, which was about one minute.
+
+<!-- VIDEO: drag product.mp4 onto this line in the GitHub editor, then delete this comment. -->
+
 The fork also shows how to limit a widget in 0.1.0. Each widget gets its own
 runtime, with only the capabilities that the user approved. The fork's server
 checks each call again.
