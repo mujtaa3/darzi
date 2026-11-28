@@ -4,6 +4,12 @@
 each widget. The widgets use your app's real API, and darzi never trusts their
 code.**
 
+<!-- VIDEO: drag darzi-demo.mp4 onto this line in the GitHub editor, then delete this comment. -->
+
+The video shows darzi in a fork of the finance app Sure, with invented data. Each
+model call in it is real. The video cuts each wait for the model, which was about
+one minute. See [Try it](#try-it).
+
 > **Status:** version 0.1.0 contains the runtime. The containment is built and
 > tested in three browsers. Per-widget grants are planned for the next release.
 > The API may change before 1.0.
@@ -95,10 +101,7 @@ widget, get widget HTML from your model, and repair a widget that breaks.
 user describes a widget, and a model writes it. The user then approves each
 capability, and the widget becomes a section of the dashboard.
 
-This 60-second video shows the fork with invented data. Each model call in it is
-real. The video cuts each wait for the model, which was about one minute.
-
-<!-- VIDEO: drag product.mp4 onto this line in the GitHub editor, then delete this comment. -->
+The video at the top of this page shows this fork.
 
 The fork also shows how to limit a widget in 0.1.0. Each widget gets its own
 runtime, with only the capabilities that the user approved. The fork's server
