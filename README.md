@@ -1,10 +1,13 @@
+
+
+
 # darzi
 
 **darzi lets the users of your web app make their own widgets. A model writes
 each widget. The widgets use your app's real API, and darzi never trusts their
 code.**
 
-<!-- VIDEO: drag darzi-demo.mp4 onto this line in the GitHub editor, then delete this comment. -->
+https://github.com/user-attachments/assets/039bf2d7-4fcf-47e4-94a3-149a14404dd6
 
 The video shows darzi in a fork of the finance app Sure, with invented data. Each
 model call in it is real. The video cuts each wait for the model, which was about
