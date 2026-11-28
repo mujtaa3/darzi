@@ -1,6 +1,3 @@
-
-
-
 # darzi
 
 **darzi lets the users of your web app make their own widgets. A model writes
